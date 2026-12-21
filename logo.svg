@@ -1,0 +1,12 @@
+<svg xmlns="http://w3.org" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="aegisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="#050B18"/>
+  <path d="M60 16 L98 32 V62 C98 85 81 101 60 108 C39 101 22 85 22 62 V32 Z" fill="none" stroke="url(#aegisGrad)" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M48 46 L70 60 L48 74" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
