@@ -12,7 +12,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir --upgrade pip && \
     pip install --no-cache-dir -r requirements.txt
 
-COPY main.py index.html logo.svg ./
+COPY main.py index.html app.js logo.svg banner.svg ./
 RUN chown -R aegisuser:aegisgroup /app
 
 USER aegisuser
