@@ -183,6 +183,13 @@ async def serve_logo_svg():
         raise HTTPException(status_code=404, detail="Logo not found.")
     return FileResponse(logo_path, media_type="image/svg+xml")
 
+@app.get("/banner.svg")
+async def serve_banner_svg():
+    banner_path = BASE_DIR / "banner.svg"
+    if not banner_path.exists():
+        raise HTTPException(status_code=404, detail="Banner not found.")
+    return FileResponse(banner_path, media_type="image/svg+xml")
+
 @app.get("/", response_class=HTMLResponse)
 async def serve_ui():
     html_path = BASE_DIR / "index.html"
